@@ -104,8 +104,7 @@ I design and ship AI agents on Copilot Studio, Microsoft Foundry and Power Platf
 > Client work stays with the client. What I can publish lands in the Microsoft and PnP repos.
 
 <p>
-<img src="https://img.shields.io/badge/Published-6-2EA043?style=for-the-badge" height="30" alt="6 published"/>
-<img src="https://img.shields.io/badge/Approved-1-2EA043?style=for-the-badge" height="30" alt="1 approved"/>
+<img src="https://img.shields.io/badge/Published-7-2EA043?style=for-the-badge" height="30" alt="7 published"/>
 <img src="https://img.shields.io/badge/In%20review-2-DBAB09?style=for-the-badge" height="30" alt="2 in review"/>
 <img src="https://img.shields.io/badge/PRs%20open-5-DBAB09?style=for-the-badge" height="30" alt="5 PRs open"/>
 </p>
@@ -114,7 +113,7 @@ I design and ship AI agents on Copilot Studio, Microsoft Foundry and Power Platf
 
 <table>
   <tr><th width="150" align="center">Status</th><th align="left">Architecture</th><th align="left"></th></tr>
-  <tr><td width="150" align="center"><img src="https://img.shields.io/badge/Approved-2EA043?style=for-the-badge" alt="Approved"/></td><td><a href="https://github.com/microsoft/PowerPnPGuidanceHub/issues/114"><b>Agent Operations Center</b> for Copilot Studio &amp; Power Platform</a></td><td>Monitoring, recovery, retry, escalation and SLA tracking for agents that take real business actions</td></tr>
+  <tr><td width="150" align="center"><a href="https://learn.microsoft.com/en-us/power-platform/architecture/reference-architectures/agent-operations-center"><img src="https://img.shields.io/badge/Published-2EA043?style=for-the-badge" alt="Published"/></a></td><td><a href="https://learn.microsoft.com/en-us/power-platform/architecture/reference-architectures/agent-operations-center"><b>Agent Operations Center</b> for Copilot Studio &amp; Power Platform</a></td><td>Monitoring, recovery, retry, escalation and SLA tracking for agents that take real business actions</td></tr>
   <tr><td width="150" align="center"><img src="https://img.shields.io/badge/In%20review-DBAB09?style=for-the-badge" alt="In review"/></td><td><a href="https://github.com/microsoft/PowerPnPGuidanceHub/issues/26"><b>Audit, eDiscovery &amp; Regulator-Ready Evidence</b>, Purview-first</a></td><td>Agent execution separated from compliance operations, audit events into Purview, eDiscovery for production</td></tr>
   <tr><td width="150" align="center"><img src="https://img.shields.io/badge/In%20review-DBAB09?style=for-the-badge" alt="In review"/></td><td><a href="https://github.com/microsoft/PowerPnPGuidanceHub/issues/117"><b>Governed agentic ALM</b> with HVE Core &amp; Power Platform pipelines</a></td><td>AI-built code-first components, governed from how a change is produced to how it is deployed</td></tr>
 </table>
